@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - Alysa Jane Galicia</title>
+  <style>
+    /* ===== Global Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background: #fffaf8; /* soft cream background */
+      color: #333; /* neutral readable tone */
+    }
+
+    /* ===== Profile Section ===== */
+    .profile-section {
+      display: flex;
+      gap: 30px;
+      padding: 20px;
+      max-width: 800px;
+      margin: 40px auto;
+      background: #ffffff; /* clean white card */
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .profile-image {
+      flex: 0 0 200px;
+    }
+
+    .profile-image img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #f6c90e; /* yellow border */
+    }
+
+    .profile-info {
+      flex: 1;
+      padding: 10px;
+    }
+
+    .profile-info h2 {
+      color: #f78fb3; /* pink heading */
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .info-item {
+      margin: 10px 0;
+      font-size: 1.05em;
+    }
+
+    .info-label {
+      font-weight: bold;
+      color: #555;
+      display: inline-block;
+      width: 100px;
+    }
+
+    .description {
+      margin-top: 20px;
+      line-height: 1.6;
+      color: #555;
+      background: #fff4cc; /* light yellow block */
+      padding: 15px;
+      border-radius: 8px;
+      border-left: 4px solid #f6c90e;
+    }
+
+    /* ===== Navigation ===== */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border-bottom: 3px solid transparent;
+    }
+
+    .nav-menu a:hover {
+      background: #fff4cc; /* soft yellow hover */
+      border-bottom-color: #f6c90e;
+      color: #f78fb3;
+    }
+
+    .nav-menu a.active {
+      color: #f78fb3;
+      border-bottom-color: #f78fb3;
+    }
+
+    /* ===== Content Sections ===== */
+    .content-section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .content-section h2 {
+      color: #f78fb3;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      text-align: left;
+      border-left: 5px solid #f6c90e;
+      padding-left: 10px;
+    }
+
+    /* ===== Resume Items ===== */
+    .resume-item {
+      margin-bottom: 30px;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 8px;
+      border-left: 4px solid #f6c90e;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .resume-item h3 {
+      margin: 0 0 10px 0;
+      color: #333;
+    }
+
+    .resume-item p {
+      margin: 5px 0;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* ===== Skills Section ===== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-category {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid #f6c90e;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .skill-category h4 {
+      margin: 0 0 15px 0;
+      color: #f78fb3;
+    }
+
+    .skill-category ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .skill-category li {
+      padding: 5px 0;
+      color: #333;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .profile-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-image {
+        flex: none;
+        align-self: center;
+      }
+
+      .nav-menu {
+        flex-wrap: wrap;
+      }
+
+      .nav-menu a {
+        padding: 12px 15px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Profile Section -->
+  <section class="profile-section">
+    <div class="profile-image">
+      <img src="alysajane.jpg" alt="Alysa Jane Galicia" />
+    </div>
+
+    <div class="profile-info">
+      <h2>Alysa Jane Galicia</h2>
+
+      <div class="info-item">
+        <span class="info-label">Age:</span>
+        <span>22</span>
+      </div>
+
+      <div class="info-item">
+        <span class="info-label">Address:</span>
+        <span>Zone 7 Bulan, Sorsogon</span>
+      </div>
+
+      <div class="info-item">
+        <span class="info-label">Course:</span>
+        <span>Bachelor of Science in Information System</span>
+      </div>
+
+      <div class="description">
+        <strong>Description:</strong><br />
+        A hardworking Bachelor of Science in Information Systems student with a strong passion for continuous learning, particularly in web development and creative problem-solving. Enthusiastic about exploring new technologies, collaborating on team projects, and finding innovative solutions. Driven by a commitment to personal growth and a vision to contribute meaningfully to future advancements in technology.
+      </div>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <nav class="sticky-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html" class="active">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Education -->
+  <section class="content-section">
+    <h2>Education</h2>
+    <div class="resume-item">
+      <h3>Bachelor of Science in Information System</h3>
+      <p>Bulan Campus, Bulan Sorsogon</p>
+      <p><strong>Sorsogon State University</strong> | 2022 - Present</p>
+      <h3>Bulan National High School</h3>
+      <p>Zone 8, Bulan, Sorsogon</p>
+      <p><strong>Senior High School (GAS Track)</strong>  |  2019 - 2022</p>
+      <p><strong>Junior High School </strong> | 2016 - 2019</p>
+      <h3>Bulan North Central School - A</h3>
+      <p>Aquino, Bulan, Sorsogon</p>
+      <p><strong>Elementary</strong>  | 2008 - 2016</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="content-section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <ul>
+          <li><strong>Technical Writer</strong> - Ability to grasp complex technical concepts quickly, whether related to software, hardware, engineering, or scientific fields. This helps in accurately documenting systems or processes. </li>
+          <li><strong>Clear and Concise Writing</strong> - Skill in writing user-friendly content that is easy to understand, using simple language, structured formats, and consistent terminology.</li>
+          <li><strong>Information Gathering </strong>- Proficient in researching, interviewing subject matter experts (SMEs), and reviewing technical materials to collect accurate information.</li>
+          <li><strong>Tool Proficiency</strong> - Familiarity with documentation tools such as Microsoft Word, MadCap Flare, Adobe FrameMaker, or markup languages like HTML, Markdown, and XML.</li>
+          <li><strong>Attention to Detail</strong> - Strong focus on accuracy, grammar, formatting, and consistency to ensure high-quality, professional documentation.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="content-section">
+    <h2>Experience</h2>
+    <div class="resume-item">
+      <h3>Outreach Program -Volunteer</h3>
+      <p><strong>Civic Welfare Training Service (CWTS)</strong> | 2022 - 2023</p>
+      <p>Participated in community outreach initiatives under CWTS</p>
+      <p>Engaged in group activities promoting civic responsibility</p>
+    </div>
+  </section>
+</body>
+</html>

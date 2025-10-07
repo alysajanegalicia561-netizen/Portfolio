@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alysa Jane Galicia - Portfolio</title>
+  <style>
+    /* ===== Reset and Base Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background: #fffaf8; /* soft creamy white */
+      color: #333; /* dark neutral text */
+    }
+
+    /* ===== Navigation ===== */
+    .top-nav {
+      background: #fff; /* clean white navbar */
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .nav-menu li {
+      margin: 0;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      text-decoration: none;
+      color: #f78fb3; /* soft pink text */
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border-bottom: 3px solid transparent;
+    }
+
+    .nav-menu a:hover {
+      background: #fff4f6; /* pale pink hover */
+      border-bottom-color: #f6c90e; /* warm yellow accent */
+      color: #f6c90e; /* switch to yellow on hover */
+    }
+
+    .nav-menu a.active {
+      color: #f78fb3; /* highlight active link */
+      border-bottom-color: #f78fb3;
+    }
+
+    /* ===== Main Content ===== */
+    .main-content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #f78fb3; /* main pink heading */
+      margin-bottom: 20px;
+    }
+
+    .welcome-text {
+      font-size: 1.2em;
+      color: #555; /* soft gray */
+      margin-bottom: 30px;
+      background: #fff4cc; /* very soft yellow background block */
+      border-left: 5px solid #f6c90e; /* yellow accent bar */
+      padding: 15px 20px;
+      border-radius: 8px;
+    }
+
+    strong {
+      color: #f78fb3;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .nav-menu {
+        flex-wrap: wrap;
+      }
+
+      .nav-menu a {
+        padding: 12px 15px;
+        font-size: 14px;
+      }
+
+      h1 {
+        font-size: 2em;
+      }
+
+      .welcome-text {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <h1>Welcome to My Portfolio</h1>
+    <p class="welcome-text">
+      I'm <strong>Alysa Jane Galicia</strong>, an Information Systems student with a strong foundation in data analysis, system design, and IT project management. This digital portfolio showcases my academic projects, technical skills, and hands-on experience with tools. My goal is to apply technology to solve real-world problems and drive business efficiency through smart information systems.
+    </p>
+  </div>
+</body>
+</html>
